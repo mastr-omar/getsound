@@ -26,7 +26,7 @@ import threading
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
-VERSION = "2.1.0"
+VERSION = "1.0.0"
 
 # ANSI color helpers (automatically disabled if not a TTY or NO_COLOR is set)
 USE_COLOR = sys.stdout.isatty() and os.environ.get("NO_COLOR") is None
